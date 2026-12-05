@@ -1,4 +1,4 @@
-import{b as g}from"./iframe-lup-5wst.js";import"./cosmoz-badge-Bk8X_uKe.js";import"./preload-helper-PPVm8Dsz.js";const{expect:e,waitFor:c}=__STORYBOOK_MODULE_TEST__,z={title:"Tests/Custom color badge"},a=r=>r.shadowRoot.querySelector(".badge"),s={render:()=>g`
+import{b as g}from"./iframe-rO0slKrP.js";import"./cosmoz-badge-Ku4JWs_P.js";import"./preload-helper-PPVm8Dsz.js";const{expect:e,waitFor:c}=__STORYBOOK_MODULE_TEST__,z={title:"Tests/Custom color badge"},a=r=>r.shadowRoot.querySelector(".badge"),s={render:()=>g`
         <cosmoz-badge id="named" color="brand">Brand</cosmoz-badge>
         <cosmoz-badge id="plain">Plain</cosmoz-badge>
         <cosmoz-badge id="red" color="#ff0000" dot>Red</cosmoz-badge>

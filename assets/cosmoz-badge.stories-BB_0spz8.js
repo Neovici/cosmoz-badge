@@ -1,4 +1,4 @@
-import{A as x,b as r,w}from"./iframe-lup-5wst.js";import"./cosmoz-badge-Bk8X_uKe.js";import"./preload-helper-PPVm8Dsz.js";const n=o=>o??x;function $(o,c,d){return o?c(o):d?.(o)}const s=({slot:o,title:c,className:d,width:t="24",height:i="24",styles:l}={})=>r`
+import{A as x,b as r,w}from"./iframe-rO0slKrP.js";import"./cosmoz-badge-Ku4JWs_P.js";import"./preload-helper-PPVm8Dsz.js";const n=o=>o??x;function $(o,c,d){return o?c(o):d?.(o)}const s=({slot:o,title:c,className:d,width:t="24",height:i="24",styles:l}={})=>r`
   <svg
     slot=${n(o)}
     class=${`arrow-right-icon ${d??""}`}
